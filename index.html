@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111318" />
+    <title>Tactical FPS — Prototype</title>
+  </head>
+  <body>
+    <main id="game">
+      <div id="hud">
+        <div class="hud-top"><span class="team team-blue">COUNTER-TERRORISTS</span><span id="round">РАУНД 1</span><span class="team team-red">TERRORISTS</span></div>
+        <div class="crosshair"><i></i><i></i><i></i><i></i></div>
+        <div class="hud-bottom">
+          <div class="stat"><small>ЗДОРОВЬЕ</small><strong id="health">100</strong></div>
+          <div class="weapon"><strong>KNIFE</strong><small>ПРОТОТИП</small></div>
+          <div class="stat ammo"><small>БОЕЗАПАС</small><strong id="ammo">∞</strong></div>
+        </div>
+      </div>
+      <section id="start-screen">
+        <div class="panel">
+          <p class="eyebrow">TACTICAL FPS / BUILD 001</p>
+          <h1>ПОЛИГОН</h1>
+          <p>Прототип тактического шутера от первого лица</p>
+          <button id="start-button">НАЧАТЬ ИГРУ</button>
+          <div class="controls">
+            <span><b>W A S D</b> — движение</span>
+            <span><b>МЫШЬ</b> — обзор</span>
+            <span><b>SPACE</b> — прыжок</span>
+            <span><b>ESC</b> — пауза</span>
+          </div>
+        </div>
+      </section>
+      <div id="hint">Нажми «Начать игру», чтобы захватить мышь</div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
